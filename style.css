@@ -1,0 +1,107 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-image: linear-gradient(to bottom, #2a7b9b, #2a7b9bc7);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  text-align: center;
+  padding: 2rem 0;
+  z-index: 10;
+  transition: all 0.3s ease;
+}
+
+.is-hidden {
+  display: none;
+}
+
+.app {
+  height: 100dvh;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  padding: 12rem 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6rem;
+}
+
+.card__title {
+  font-size: 1.6rem;
+  color: #1febaa;
+  text-shadow: 0 0 5px #aaa;
+}
+
+.card__actions {
+  position: relative;
+}
+
+.card__hint {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -40px);
+  color: #a3e42b;
+  font-size: 1.2rem;
+  font-weight: 600;
+  opacity: 0;
+}
+
+.btn {
+  padding: 5px 2rem;
+  border-radius: 0.5rem;
+  border: 0;
+  outline: 0;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.btn.btn--yes {
+  background-color: #067406;
+  color: #e9e914;
+}
+
+.btn.btn--no {
+  background-color: #ec0d0d;
+  color: #1f1d1d;
+}
+
+.overlay__title {
+  animation: moveEl 5s;
+  color: orange;
+}
+
+@keyframes moveEl {
+  0% {
+    transform: translateY(-260px);
+  }
+
+  50% {
+    transform: translateY(50px);
+  }
+
+  80% {
+    transform: translateY(8px);
+  }
+
+  90% {
+    transform: translateY(20px);
+  }
+
+  100% {
+    transform: translateY(-150px);
+  }
+}
