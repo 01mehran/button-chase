@@ -1,5 +1,7 @@
 "use strict";
 
+import { moveNoButton } from "./handleMoveNoButton.js";
+
 // select elements;
 const overlay = document.getElementById("overlay");
 const yesButton = document.getElementById("yesBtn");
@@ -24,20 +26,20 @@ document.addEventListener("DOMContentLoaded", () => {
     }, 3000);
   }
 
-  function moveNoButton() {
-    const btnRec = noButton.getBoundingClientRect();
-    const padding = 16;
+  // function moveNoButton() {
+  //   const btnRec = noButton.getBoundingClientRect();
+  //   const padding = 16;
 
-    const maxX = window.innerWidth - btnRec.width - padding;
-    const maxY = window.innerHeight - btnRec.height - padding;
+  //   const maxX = window.innerWidth - btnRec.width - padding;
+  //   const maxY = window.innerHeight - btnRec.height - padding;
 
-    const randomX = padding + Math.random() * maxX;
-    const randomY = padding + Math.random() * maxY;
+  //   const randomX = padding + Math.random() * maxX;
+  //   const randomY = padding + Math.random() * maxY;
 
-    noButton.style.position = "fixed";
-    noButton.style.left = `${randomX}px`;
-    noButton.style.top = `${randomY}px`;
-  }
+  //   noButton.style.position = "fixed";
+  //   noButton.style.left = `${randomX}px`;
+  //   noButton.style.top = `${randomY}px`;
+  // }
 
   // listeners;
   yesButton.addEventListener("click", showYesButtonHint);
