@@ -9,14 +9,14 @@ const successMessage = document.getElementById("successMessage");
 const noButton = document.getElementById("noBtn");
 
 document.addEventListener("DOMContentLoaded", () => {
-  // show overlay and it's message;
+  // show overlay;
   let overlayInterval = setInterval(() => {
     overlay.classList.remove("hidden");
 
     setTimeout(() => {
       overlay.classList.add("hidden");
     }, 5000);
-  }, 15000);
+  }, 20000);
 
   function showYesButtonHint() {
     successMessage.style.opacity = "1";
