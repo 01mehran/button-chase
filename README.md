@@ -2,6 +2,10 @@
 
 A playful and slightly stubborn JavaScript mini-app that asks a loaded question and makes it... interesting to answer.
 
+## preview 📷
+
+![image](./demo.png)
+
 ## ✨ Features
 
 - The Ultimate Question: Presents the user with a very humble inquiry: "Do you agree that I’m the best programmer in the world? 🤣😅"
@@ -21,3 +25,19 @@ A playful and slightly stubborn JavaScript mini-app that asks a loaded question 
 - Pure Vanilla JavaScript (no frameworks, no dependencies)
 - HTML5
 - CSS3 (for styling and animations)
+
+## 🤝 Contributing
+
+1. Contributions are welcome! Here's how you can help:
+
+1. Fork the project
+
+1. Create a feature branch (git checkout -b feature/AmazingFeature)
+
+1. Commit your changes (git commit -m 'Add some AmazingFeature')
+
+1. Push to the branch (git push origin feature/AmazingFeature)
+
+1. Open a Pull Request
+
+> Made with ❤️ by Mehran
