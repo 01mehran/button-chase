@@ -17,7 +17,6 @@ document.addEventListener("DOMContentLoaded", () => {
       overlay.classList.add("hidden");
     }, 5000);
   }, 20000);
-
   function showYesButtonHint() {
     successMessage.style.opacity = "1";
 
