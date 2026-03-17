@@ -1,4 +1,4 @@
-const noButton = document.getElementById("noBtn");
+import { noButton } from "./elements.js";
 
 export function moveNoButton() {
   const btnRec = noButton.getBoundingClientRect();
