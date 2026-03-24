@@ -1,20 +1,15 @@
 "use strict";
 
 // elements;
-import { noButton, overlay, successMessage, yesButton } from "./elements.js";
+import { noButton, successMessage, yesButton } from "./elements.js";
 
 // components;
 import { moveNoButton } from "./handleMoveNoButton.js";
+import { handleShowHideOverlay } from "./overlay.js";
 
 document.addEventListener("DOMContentLoaded", () => {
-  // show overlay;
-  let overlayInterval = setInterval(() => {
-    overlay.classList.remove("hidden");
+  handleShowHideOverlay();
 
-    setTimeout(() => {
-      overlay.classList.add("hidden");
-    }, 5000);
-  }, 20000);
   function showYesButtonHint() {
     successMessage.style.opacity = "1";
 
@@ -29,6 +24,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // clear interval;
   window.addEventListener("beforeunload", () => {
-    clearInterval(overlayInterval);
+    clearInterval(handleShowHideOverlay);
   });
 });
